@@ -3,7 +3,7 @@
 <h1>Switching Successor Measures for Hierarchical Zero-shot Reinforcement Learning</h1>
 
 <p>
-  <a href="PASTE_PAPER_LINK_HERE">Paper</a> •
+  <a href="https://arxiv.org/abs/2605.13207">Paper</a> •
   <a href="https://stestokth.github.io/switching-successors/">Project Website</a>
 </p>
 
